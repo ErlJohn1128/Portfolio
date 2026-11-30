@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+#techstack-container {
+    background-color: #dbdfe4;
+}
+
+.tech-stack-intro {
+  margin-top: 0.5rem;
+  color: #475569;
+}
+
+.tech-stack {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0;
+  background: #f8fafc;
+}
+
+.tech-stack-group h4 {
+  margin-bottom: 0.75rem;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.tech-stack-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.tech-stack-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0;
+  background: #fff;
+  color: #334155;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.tech-stack-item img {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  object-fit: contain;
+}
