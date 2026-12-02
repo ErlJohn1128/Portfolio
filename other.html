@@ -1,113 +1,159 @@
-<!-- Other Projects -->
-          <div>
-            <h3 class="text-2xl font-bold mb-4">
-              More Projects
-            </h3>
-            <div class="grid grid-cols-4 gap-3">
-              
-              <!-- Project Card 1 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Other Projects - Earl John T. Bozar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dist/tailwind.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="text-slate-900 bg-slate-200 min-h-screen flex lg:px-50 py-10">
+    <div class="flex flex-1 min-w-0 gap-6">
+      
+      <!-- Contact and Socials -->
+      <aside class="hidden lg:flex flex-col items-center pt-10 w-20">
+        <nav class="flex flex-col gap-6">
+          <a href="https://github.com/ErlJohn1128" target="_blank" rel="noopener noreferrer" class="text-slate-700 hover:text-slate-900 hover:-translate-y-2 transition" title="GitHub">
+            <img src="images/icons/github-icon.svg" alt="GitHub" class="w-6 h-6" />
+          </a>
+          <a href="https://www.facebook.com/lovehannie1128" target="_blank" rel="noopener noreferrer" class="text-slate-700 hover:text-slate-900 hover:-translate-y-2 transition" title="Facebook">
+            <img src="images/icons/facebook-icon.svg" alt="Facebook" class="w-6 h-6" />
+          </a>
+          <a href="https://discord.com/users/1266635014104420373" target="_blank" rel="noopener noreferrer" class="text-slate-700 hover:text-slate-900 hover:-translate-y-2 transition" title="Discord">
+            <img src="images/icons/discord-icon.svg" alt="Discord" class="w-6 h-6" />
+          </a>
+          <a href="mailto:erljohn004@gmail.com" class="text-slate-700 hover:text-slate-900 hover:-translate-y-2 transition" title="Email">
+            <img src="images/icons/email-icon.svg" alt="Email" class="w-6 h-6" />
+          </a>
+          <a href="https://www.linkedin.com/in/earl-john-bozar-009708387/" target="_blank" rel="noopener noreferrer" class="text-slate-700 hover:text-slate-900 hover:-translate-y-2 transition" title="LinkedIn">
+            <img src="images/icons/linkedin-icon.svg" alt="LinkedIn" class="w-6 h-6" />
+          </a>
+        </nav>
+
+        <div class="border-l border-slate-400 h-20 mt-8"></div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 min-w-0 p-8">
+        <a 
+          href="index.html" 
+          class="flex text-md underline gap-1 hover:text-slate-700"
+        >
+          &larr; Back to Previous Page
+        </a>
+
+        <header class="my-5">
+          <div class="flex items-center justify-between">
+            <h1 class="text-2xl font-bold">Other Projects</h1>
+            
+          </div>
+        </header>
+
+        <div class="flex flex-col gap-6">
+
+          <!-- Project: Mini Unix Shell -->
+          <div class="flex p-4 pr-6 border border-slate-500 rounded-lg gap-4">
+            <div class="w-[25%] aspect-video shrink-0 overflow-hidden rounded bg-slate-300">
+              <img 
+                src="images/project-shell.png" alt="Mini Unix Shell"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="flex flex-col justify-center gap-2.5 flex-1">
+              <h4 class="text-2xl font-bold">Mini Unix Shell (Ongoing)</h4>
+              <p class="text-lg text-gray-700 text-justify">
+                A shell implementation with command execution, pipe support, and I/O redirection. Built to explore systems programming fundamentals. 
+              </p>
+              <div class="flex gap-2 flex-wrap">
+                <div class="flex bg-white items-center justify-start rounded-sm py-1 px-2 gap-1 border border-gray-500">
+                  <img 
+                    src="images/technologies/c-icon.svg" alt="C"
+                    class="w-4 h-4"
+                  />
+                  <label class="text-xs text-gray-700 font-semibold">C</label>
                 </div>
               </div>
-
-              <!-- Project Card 2 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
-                </div>
+              <div class="flex self-end gap-4">
+               
               </div>
-
-              <!-- Project Card 3 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
-                </div>
-              </div>
-
-              <!-- Project Card 4 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
-                </div>
-              </div>
-
-              <!-- Project Card 5 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
-                </div>
-              </div>
-
-              <!-- Project Card 6 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
-                </div>
-              </div>
-
-              <!-- Project Card 7 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
-                </div>
-              </div>
-
-              <!-- Project Card 8 -->
-              <div class="border border-slate-400 rounded-lg p-3 hover:shadow-md hover:border-slate-500 transition">
-                <div class="bg-slate-100 h-32 rounded mb-2 flex items-center justify-center">
-                  <span class="text-gray-400 text-sm">Project</span>
-                </div>
-                <h4 class="text-sm font-bold text-slate-900 mb-1">Project Name</h4>
-                <p class="text-xs text-gray-600 line-clamp-2 mb-2">Brief description here</p>
-                <div class="flex gap-2">
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Demo</a>
-                  <a href="#" class="text-xs text-blue-600 hover:underline">Repo</a>
-                </div>
-              </div>
-
             </div>
           </div>
+
+          <!-- Project 2: Pacman -->
+          <div class="flex p-4 pr-6 border border-slate-500 rounded-lg gap-4">
+            <div class="w-[25%] aspect-video shrink-0 overflow-hidden rounded bg-slate-300">
+              <img 
+                src="images/project-pacman.png" alt="Pacman"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="flex flex-col justify-center gap-2.5 flex-1">
+              <h4 class="text-2xl font-bold">Pacman</h4>
+              <p class="text-lg text-gray-700 text-justify">
+                A classic Pacman game recreation with collision detection and scoreboard built using SFML library as a warm-up project.
+              </p>
+              <div class="flex gap-2 flex-wrap">
+                <div class="flex bg-white items-center justify-start rounded-sm py-1 px-2 gap-1 border border-gray-500">
+                  <img 
+                    src="images/technologies/cpp-icon.svg" alt="C++"
+                    class="w-4 h-4"
+                  />
+                  <label class="text-xs text-gray-700 font-semibold">C++</label>
+                </div>
+              </div>
+              <div class="flex self-end gap-4">
+                <a 
+                  href="https://github.com/ErlJohn1128/pacman"
+                  target="_blank" rel="noopener noreferrer"
+                  class="hover:underline"
+                >
+                  See Repository
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Pong -->
+        <div class="flex p-4 pr-6 border border-slate-500 rounded-lg gap-4">
+          <div class="w-[25%] aspect-video shrink-0 overflow-hidden rounded bg-slate-300">
+            <img 
+              src="images/project-pong.png" alt="Pong"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'"
+            />
+          </div>
+          <div class="flex flex-col justify-center gap-2.5 flex-1">
+            <h4 class="text-2xl font-bold">Pong</h4>
+            <p class="text-lg text-gray-700 text-justify">
+              A classic Pong game featuring ball physics, score logging, and simple AI opponent.
+            </p>
+            <div class="flex gap-2 flex-wrap">
+              <div class="flex bg-white items-center justify-start rounded-sm py-1 px-2 gap-1 border border-gray-500">
+                <img 
+                  src="images/technologies/cpp-icon.svg" alt="C++"
+                  class="w-4 h-4"
+                />
+                <label class="text-xs text-gray-700 font-semibold">C++</label>
+              </div>
+            </div>
+            <div class="flex self-end gap-4">
+              <a 
+                href="https://github.com/ErlJohn1128/pong"
+                target="_blank" rel="noopener noreferrer"
+                class="hover:underline"
+              >
+                See Repository
+              </a>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
