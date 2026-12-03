@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+* {
+  transition: flex 0.3s ease, width 0.3s ease, margin 0.3s ease, padding 0.3s ease, gap 0.3s ease;
+}
+
 #techstack-container {
     background-color: #dbdfe4;
 }
